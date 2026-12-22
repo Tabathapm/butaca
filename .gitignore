@@ -1,0 +1,19 @@
+# Java
+target/
+build/
+*.class
+# Node
+node_modules/
+dist/
+# Python
+.venv/
+__pycache__/
+# IDEs
+.idea/
+.vscode/
+*.iml
+# Sistema
+.DS_Store
+# Secretos: nunca al repositorio
+.env
+*.pem
